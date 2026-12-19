@@ -1,0 +1,32 @@
+{
+  "classification": {
+    "rows_by_cohort": {
+      "main": 2936
+    },
+    "modalities": {
+      "Bitewing": 100,
+      "Intraoral unspecified": 1220,
+      "OPG": 1616
+    },
+    "images_without_usable_ground_truth": 33379
+  },
+  "detection": {
+    "rows_by_cohort": {
+      "main": 7211
+    },
+    "modalities": {
+      "Intraoral unspecified": 1703,
+      "OPG": 5508
+    },
+    "images_without_usable_ground_truth": 29104
+  },
+  "segmentation": {
+    "rows_by_cohort": {
+      "main": 13820
+    },
+    "modalities": {
+      "OPG": 13820
+    },
+    "images_without_usable_ground_truth": 22495
+  }
+}

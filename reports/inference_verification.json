@@ -1,0 +1,14 @@
+{
+  "classification:main": {
+    "status": "verified",
+    "image_id": "2a203ee264223c46eb56a706"
+  },
+  "detection:main": {
+    "status": "verified",
+    "image_id": "2a203ee264223c46eb56a706"
+  },
+  "segmentation:main": {
+    "status": "verified",
+    "image_id": "1b482e141f79e8e5716a7174"
+  }
+}

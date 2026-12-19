@@ -1,0 +1,24 @@
+{
+  "policy": "70/15/15 targets with globally grouped allocation and reserved evaluation-only and source test groups",
+  "counts": {
+    "classification:main": {
+      "train": 1619,
+      "validation": 476,
+      "test": 841
+    },
+    "detection:main": {
+      "train": 3754,
+      "validation": 1062,
+      "test": 2395
+    },
+    "segmentation:main": {
+      "train": 6412,
+      "validation": 1885,
+      "test": 5523
+    }
+  },
+  "largest_group": 4200,
+  "blocked": {},
+  "patient_identified": 0,
+  "limitations": "Patient leakage can only be checked where explicit identifiers exist. Similarity checks are not identity proof."
+}

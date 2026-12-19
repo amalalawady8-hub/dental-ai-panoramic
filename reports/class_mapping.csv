@@ -1,0 +1,127 @@
+﻿task,format,original,unified,reason
+classification,image-level folder,caries,caries,explicit lexical mapping
+classification,image-level folder,crown,crown,explicit lexical mapping
+classification,image-level folder,healthy_or_other,,non-atomic or uncertain label; not supervised as a target class
+classification,image-level folder,impacted,impacted_tooth,explicit lexical mapping
+classification,image-level folder,multiple_conditions,,non-atomic or uncertain label; not supervised as a target class
+classification,image-level folder,rct,rct,explicit lexical mapping
+classification,image-level folder,restoration,restoration,explicit lexical mapping
+detection,COCO,BDR,,unresolved class semantics
+detection,COCO,Bridge,,unresolved class semantics
+detection,COCO,Cap,,unresolved class semantics
+detection,COCO,Caries,caries,explicit lexical mapping
+detection,COCO,Crown,crown,explicit lexical mapping
+detection,COCO,Curve Root,,unresolved class semantics
+detection,COCO,Distoangular impaction,,unresolved class semantics
+detection,COCO,E0,,unresolved class semantics
+detection,COCO,E1,,unresolved class semantics
+detection,COCO,E2,,unresolved class semantics
+detection,COCO,E3,,unresolved class semantics
+detection,COCO,E4,,unresolved class semantics
+detection,COCO,Filling,restoration,explicit lexical mapping
+detection,COCO,Horizontal Impaction,,unresolved class semantics
+detection,COCO,Implant,,unresolved class semantics
+detection,COCO,Malaligned,,unresolved class semantics
+detection,COCO,Mandibular Canal,,unresolved class semantics
+detection,COCO,Mesioangular Impaction,,unresolved class semantics
+detection,COCO,Missing Teeth,,unresolved class semantics
+detection,COCO,Missing teeth,,unresolved class semantics
+detection,COCO,Mixed Dentition,,unresolved class semantics
+detection,COCO,N1,,unresolved class semantics
+detection,COCO,N2,,unresolved class semantics
+detection,COCO,N3,,unresolved class semantics
+detection,COCO,Normal Teeth,,unresolved class semantics
+detection,COCO,Periapical lesion,,unresolved class semantics
+detection,COCO,Periodontities,,unresolved class semantics
+detection,COCO,Rediolucency,,unresolved class semantics
+detection,COCO,Retained root,,unresolved class semantics
+detection,COCO,Root Canal Treatment,rct,explicit lexical mapping
+detection,COCO,Root Piece,,unresolved class semantics
+detection,COCO,Rootcanel,,unresolved class semantics
+detection,COCO,Unerupted Wisdom Teeth,,unresolved class semantics
+detection,COCO,apical abscss,,unresolved class semantics
+detection,COCO,croen,,unresolved class semantics
+detection,COCO,g,,unresolved class semantics
+detection,COCO,impacted tooth,impacted_tooth,explicit lexical mapping
+detection,COCO,maxillary sinus,,unresolved class semantics
+detection,VOC,Badly Decayed,badly_decayed,explicit lexical mapping
+detection,VOC,Caries,caries,explicit lexical mapping
+detection,VOC,Crown,crown,explicit lexical mapping
+detection,VOC,Normal,normal_object,object annotation retained with source semantics; image health is unconfirmed
+detection,VOC,RCT,rct,explicit lexical mapping
+detection,VOC,Restoration,restoration,explicit lexical mapping
+detection,YOLO,source_local_id_0,,unresolved class semantics
+detection,YOLO,source_local_id_1,,unresolved class semantics
+detection,YOLO,source_local_id_2,,unresolved class semantics
+detection,YOLO,source_local_id_3,,unresolved class semantics
+detection,YOLO,source_local_id_4,,unresolved class semantics
+detection,YOLO,source_local_id_5,,unresolved class semantics
+segmentation,COCO,BDR,,unresolved class semantics
+segmentation,COCO,Bridge,,unresolved class semantics
+segmentation,COCO,Cap,,unresolved class semantics
+segmentation,COCO,Caries,caries,explicit lexical mapping
+segmentation,COCO,Crown,crown,explicit lexical mapping
+segmentation,COCO,Curve Root,,unresolved class semantics
+segmentation,COCO,Distoangular impaction,,unresolved class semantics
+segmentation,COCO,E0,,unresolved class semantics
+segmentation,COCO,E1,,unresolved class semantics
+segmentation,COCO,E2,,unresolved class semantics
+segmentation,COCO,E3,,unresolved class semantics
+segmentation,COCO,E4,,unresolved class semantics
+segmentation,COCO,Filling,restoration,explicit lexical mapping
+segmentation,COCO,Horizontal Impaction,,unresolved class semantics
+segmentation,COCO,Implant,,unresolved class semantics
+segmentation,COCO,Malaligned,,unresolved class semantics
+segmentation,COCO,Mandibular Canal,,unresolved class semantics
+segmentation,COCO,Mesioangular Impaction,,unresolved class semantics
+segmentation,COCO,Missing Teeth,,unresolved class semantics
+segmentation,COCO,Missing teeth,,unresolved class semantics
+segmentation,COCO,Mixed Dentition,,unresolved class semantics
+segmentation,COCO,N1,,unresolved class semantics
+segmentation,COCO,N2,,unresolved class semantics
+segmentation,COCO,N3,,unresolved class semantics
+segmentation,COCO,Normal Teeth,,unresolved class semantics
+segmentation,COCO,Periapical lesion,,unresolved class semantics
+segmentation,COCO,Periodontities,,unresolved class semantics
+segmentation,COCO,Rediolucency,,unresolved class semantics
+segmentation,COCO,Retained root,,unresolved class semantics
+segmentation,COCO,Root Canal Treatment,rct,explicit lexical mapping
+segmentation,COCO,Root Piece,,unresolved class semantics
+segmentation,COCO,Rootcanel,,unresolved class semantics
+segmentation,COCO,Unerupted Wisdom Teeth,,unresolved class semantics
+segmentation,COCO,apical abscss,,unresolved class semantics
+segmentation,COCO,croen,,unresolved class semantics
+segmentation,COCO,g,,unresolved class semantics
+segmentation,COCO,impacted tooth,impacted_tooth,explicit lexical mapping
+segmentation,COCO,maxillary sinus,,unresolved class semantics
+segmentation,YOLO,source_local_id_0,,unresolved class semantics
+segmentation,YOLO,source_local_id_1,,unresolved class semantics
+segmentation,YOLO,source_local_id_10,,unresolved class semantics
+segmentation,YOLO,source_local_id_11,,unresolved class semantics
+segmentation,YOLO,source_local_id_12,,unresolved class semantics
+segmentation,YOLO,source_local_id_13,,unresolved class semantics
+segmentation,YOLO,source_local_id_14,,unresolved class semantics
+segmentation,YOLO,source_local_id_15,,unresolved class semantics
+segmentation,YOLO,source_local_id_16,,unresolved class semantics
+segmentation,YOLO,source_local_id_17,,unresolved class semantics
+segmentation,YOLO,source_local_id_18,,unresolved class semantics
+segmentation,YOLO,source_local_id_19,,unresolved class semantics
+segmentation,YOLO,source_local_id_2,,unresolved class semantics
+segmentation,YOLO,source_local_id_20,,unresolved class semantics
+segmentation,YOLO,source_local_id_21,,unresolved class semantics
+segmentation,YOLO,source_local_id_22,,unresolved class semantics
+segmentation,YOLO,source_local_id_23,,unresolved class semantics
+segmentation,YOLO,source_local_id_24,,unresolved class semantics
+segmentation,YOLO,source_local_id_25,,unresolved class semantics
+segmentation,YOLO,source_local_id_26,,unresolved class semantics
+segmentation,YOLO,source_local_id_27,,unresolved class semantics
+segmentation,YOLO,source_local_id_28,,unresolved class semantics
+segmentation,YOLO,source_local_id_29,,unresolved class semantics
+segmentation,YOLO,source_local_id_3,,unresolved class semantics
+segmentation,YOLO,source_local_id_30,,unresolved class semantics
+segmentation,YOLO,source_local_id_4,,unresolved class semantics
+segmentation,YOLO,source_local_id_5,,unresolved class semantics
+segmentation,YOLO,source_local_id_6,,unresolved class semantics
+segmentation,YOLO,source_local_id_7,,unresolved class semantics
+segmentation,YOLO,source_local_id_8,,unresolved class semantics
+segmentation,YOLO,source_local_id_9,,unresolved class semantics
