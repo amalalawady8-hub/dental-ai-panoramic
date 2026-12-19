@@ -1,0 +1,54 @@
+{
+  "classification:main": {
+    "task": "classification",
+    "architecture": "efficientnet_b0",
+    "size": 320,
+    "classes": [
+      "caries",
+      "crown",
+      "impacted_tooth",
+      "rct",
+      "restoration"
+    ],
+    "multi_label": false,
+    "weights": "../models/classification_main_d6ca0238936c.pt",
+    "modalities": [
+      "Bitewing",
+      "Intraoral unspecified",
+      "OPG"
+    ]
+  },
+  "detection:main": {
+    "task": "detection",
+    "architecture": "retinanet_resnet50",
+    "size": 416,
+    "classes": [
+      "badly_decayed",
+      "caries",
+      "crown",
+      "impacted_tooth",
+      "normal_object",
+      "rct",
+      "restoration"
+    ],
+    "multi_label": false,
+    "weights": "../models/detection_main_281b99296a15.pt",
+    "modalities": [
+      "Intraoral unspecified",
+      "OPG"
+    ]
+  },
+  "segmentation:main": {
+    "task": "segmentation",
+    "architecture": "unet",
+    "size": 416,
+    "classes": [
+      "annotated_foreground"
+    ],
+    "multi_label": false,
+    "weights": "../models/segmentation_main_289ab6c7b5c2.pt",
+    "modalities": [
+      "OPG"
+    ]
+  }
+}
