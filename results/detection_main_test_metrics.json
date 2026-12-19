@@ -1,0 +1,246 @@
+{
+  "selection_lock": {
+    "checkpoint_sha256": "281b99296a1595ea55786ed964a83835ac0eb1fd666a49786b063a1e5766c798",
+    "dataset_identity": "07a598b9fb8758ee648dd7f1bac3d98f54bf8e9368896e99f4ac5dd25fe09982",
+    "architecture": "retinanet_resnet50",
+    "variant": "no_intensity_aug"
+  },
+  "images": 2395,
+  "metrics": {
+    "selection": 0.12949431397723513,
+    "map50": 0.2722354122343217,
+    "map50_95": 0.12949431397723513,
+    "protocol": "class TP matching by score, 101 recall points, IoU 0.50–0.95, at most 100 predictions/image; no crowd, area bins or ignored GT",
+    "per_class": {
+      "badly_decayed": {
+        "ap50": 0.04152387880173747,
+        "ap50_95": 0.0068750080820586396,
+        "truth": 52,
+        "precision_at_030": 0.0,
+        "recall_at_030": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 52,
+        "matched_iou": 0.0
+      },
+      "caries": {
+        "ap50": 0.00022802153096784946,
+        "ap50_95": 3.813126398496157e-05,
+        "truth": 579,
+        "precision_at_030": 0.0,
+        "recall_at_030": 0.0,
+        "tp": 0,
+        "fp": 302,
+        "fn": 579,
+        "matched_iou": 0.0
+      },
+      "crown": {
+        "ap50": 0.5734104593279011,
+        "ap50_95": 0.299298821423418,
+        "truth": 971,
+        "precision_at_030": 0.36544696618805,
+        "recall_at_030": 0.8125643666323378,
+        "tp": 789,
+        "fp": 1370,
+        "fn": 182,
+        "matched_iou": 0.76587016568891
+      },
+      "impacted_tooth": {
+        "ap50": 0.9031317395918697,
+        "ap50_95": 0.48844283799941063,
+        "truth": 5363,
+        "precision_at_030": 0.7736051502145923,
+        "recall_at_030": 0.9410777549878799,
+        "tp": 5047,
+        "fp": 1477,
+        "fn": 316,
+        "matched_iou": 0.7763565533794647
+      },
+      "normal_object": {
+        "ap50": 0.1506597505144386,
+        "ap50_95": 0.05052183357251063,
+        "truth": 44,
+        "precision_at_030": 0.0,
+        "recall_at_030": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 44,
+        "matched_iou": 0.0
+      },
+      "rct": {
+        "ap50": 0.04873775119406233,
+        "ap50_95": 0.008286639482198268,
+        "truth": 1866,
+        "precision_at_030": 0.07574022574840504,
+        "recall_at_030": 0.24812433011789925,
+        "tp": 463,
+        "fp": 5650,
+        "fn": 1403,
+        "matched_iou": 0.5990213064344089
+      },
+      "restoration": {
+        "ap50": 0.18795628467927464,
+        "ap50_95": 0.05299692601706475,
+        "truth": 7499,
+        "precision_at_030": 0.22450158913608784,
+        "recall_at_030": 0.41445526070142685,
+        "tp": 3108,
+        "fp": 10736,
+        "fn": 4391,
+        "matched_iou": 0.6641387934466894
+      }
+    }
+  },
+  "error_report": "/kaggle/working/dental_project/results/detection_main_test_errors.jsonl.gz",
+  "predictions": "/kaggle/working/dental_project/results/detection_main_test_predictions.jsonl.gz",
+  "preprocessing_size": 416,
+  "loss": null,
+  "modality_breakdown": {
+    "Intraoral unspecified": {
+      "n": 115,
+      "metrics": {
+        "selection": 0.11406547612283985,
+        "map50": 0.21238049670009634,
+        "map50_95": 0.11406547612283985,
+        "protocol": "class TP matching by score, 101 recall points, IoU 0.50–0.95, at most 100 predictions/image; no crowd, area bins or ignored GT",
+        "per_class": {
+          "badly_decayed": {
+            "ap50": 0.04152387880173747,
+            "ap50_95": 0.0068750080820586396,
+            "truth": 52,
+            "precision_at_030": 0.0,
+            "recall_at_030": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 52,
+            "matched_iou": 0.0
+          },
+          "caries": {
+            "ap50": null,
+            "ap50_95": null,
+            "truth": 0
+          },
+          "crown": {
+            "ap50": 0.5958269325719125,
+            "ap50_95": 0.3842308758405323,
+            "truth": 11,
+            "precision_at_030": 0.35,
+            "recall_at_030": 0.6363636363636364,
+            "tp": 7,
+            "fp": 13,
+            "fn": 4,
+            "matched_iou": 0.8445977994373867
+          },
+          "impacted_tooth": {
+            "ap50": null,
+            "ap50_95": null,
+            "truth": 0
+          },
+          "normal_object": {
+            "ap50": 0.1575296484819179,
+            "ap50_95": 0.05315389617845867,
+            "truth": 44,
+            "precision_at_030": 0.0,
+            "recall_at_030": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 44,
+            "matched_iou": 0.0
+          },
+          "rct": {
+            "ap50": 0.05464152694481755,
+            "ap50_95": 0.012002124390309787,
+            "truth": 28,
+            "precision_at_030": 0.0,
+            "recall_at_030": 0.0,
+            "tp": 0,
+            "fp": 1,
+            "fn": 28,
+            "matched_iou": 0.0
+          },
+          "restoration": {
+            "ap50": null,
+            "ap50_95": null,
+            "truth": 0
+          }
+        }
+      }
+    },
+    "OPG": {
+      "n": 2280,
+      "metrics": {
+        "selection": 0.16980243056684402,
+        "map50": 0.3428980050869988,
+        "map50_95": 0.16980243056684402,
+        "protocol": "class TP matching by score, 101 recall points, IoU 0.50–0.95, at most 100 predictions/image; no crowd, area bins or ignored GT",
+        "per_class": {
+          "badly_decayed": {
+            "ap50": null,
+            "ap50_95": null,
+            "truth": 0
+          },
+          "caries": {
+            "ap50": 0.00022915991746295532,
+            "ap50_95": 3.8321470681438284e-05,
+            "truth": 579,
+            "precision_at_030": 0.0,
+            "recall_at_030": 0.0,
+            "tp": 0,
+            "fp": 302,
+            "fn": 579,
+            "matched_iou": 0.0
+          },
+          "crown": {
+            "ap50": 0.5741593993877866,
+            "ap50_95": 0.2991712384292604,
+            "truth": 960,
+            "precision_at_030": 0.3655913978494624,
+            "recall_at_030": 0.8145833333333333,
+            "tp": 782,
+            "fp": 1357,
+            "fn": 178,
+            "matched_iou": 0.7651654426246652
+          },
+          "impacted_tooth": {
+            "ap50": 0.9031603088287593,
+            "ap50_95": 0.4884577912326199,
+            "truth": 5363,
+            "precision_at_030": 0.7741984967019482,
+            "recall_at_030": 0.9410777549878799,
+            "tp": 5047,
+            "fp": 1472,
+            "fn": 316,
+            "matched_iou": 0.7763565533794647
+          },
+          "normal_object": {
+            "ap50": null,
+            "ap50_95": null,
+            "truth": 0
+          },
+          "rct": {
+            "ap50": 0.048748451516015236,
+            "ap50_95": 0.008278285762028981,
+            "truth": 1838,
+            "precision_at_030": 0.07575261780104713,
+            "recall_at_030": 0.25190424374319914,
+            "tp": 463,
+            "fp": 5649,
+            "fn": 1375,
+            "matched_iou": 0.5990213064344089
+          },
+          "restoration": {
+            "ap50": 0.18819270578496985,
+            "ap50_95": 0.05306651593962932,
+            "truth": 7499,
+            "precision_at_030": 0.22490773572617412,
+            "recall_at_030": 0.41445526070142685,
+            "tp": 3108,
+            "fp": 10711,
+            "fn": 4391,
+            "matched_iou": 0.6641387934466894
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,436 @@
+{
+  "selection_lock": {
+    "checkpoint_sha256": "d6ca0238936c206387ee26b5c1d462b80e4bc7296e4e6cccf1daf3fb695d4285",
+    "dataset_identity": "8cfe71c74b4437f79ba17cbb7ad634d698488182f2d1e98ec2c4722f3184b907",
+    "architecture": "efficientnet_b0",
+    "variant": "baseline"
+  },
+  "images": 841,
+  "metrics": {
+    "selection": 0.6193040316465602,
+    "macro_f1": 0.6193040316465602,
+    "accuracy": 0.8347205707491082,
+    "macro_precision": 0.6816766939621511,
+    "macro_recall": 0.5931169831008857,
+    "report": {
+      "caries": {
+        "precision": 0.7819905213270142,
+        "recall": 0.859375,
+        "f1-score": 0.8188585607940446,
+        "support": 192.0
+      },
+      "crown": {
+        "precision": 0.8695652173913043,
+        "recall": 0.5,
+        "f1-score": 0.6349206349206349,
+        "support": 40.0
+      },
+      "impacted_tooth": {
+        "precision": 0.8803571428571428,
+        "recall": 0.9535783365570599,
+        "f1-score": 0.9155060352831941,
+        "support": 517.0
+      },
+      "rct": {
+        "precision": 0.7,
+        "recall": 0.6,
+        "f1-score": 0.6461538461538462,
+        "support": 35.0
+      },
+      "restoration": {
+        "precision": 0.17647058823529413,
+        "recall": 0.05263157894736842,
+        "f1-score": 0.08108108108108109,
+        "support": 57.0
+      },
+      "accuracy": 0.8347205707491082,
+      "macro avg": {
+        "precision": 0.6816766939621511,
+        "recall": 0.5931169831008857,
+        "f1-score": 0.6193040316465602,
+        "support": 841.0
+      },
+      "weighted avg": {
+        "precision": 0.8021739062746652,
+        "recall": 0.8347205707491082,
+        "f1-score": 0.8123320993432813,
+        "support": 841.0
+      }
+    },
+    "confusion": [
+      [
+        165,
+        2,
+        24,
+        1,
+        0
+      ],
+      [
+        5,
+        20,
+        0,
+        5,
+        10
+      ],
+      [
+        21,
+        0,
+        493,
+        1,
+        2
+      ],
+      [
+        9,
+        1,
+        2,
+        21,
+        2
+      ],
+      [
+        11,
+        0,
+        41,
+        2,
+        3
+      ]
+    ],
+    "roc_auc_per_class": {
+      "caries": 0.9518570236260915,
+      "crown": 0.9714731585518103,
+      "impacted_tooth": 0.9467368722687872,
+      "rct": 0.9287486706841546,
+      "restoration": 0.6357858933046903
+    },
+    "average_precision_per_class": {
+      "caries": 0.8497772753802064,
+      "crown": 0.7916629951743145,
+      "impacted_tooth": 0.9581750061299983,
+      "rct": 0.6829546525875722,
+      "restoration": 0.11162914197002059
+    }
+  },
+  "error_report": "/kaggle/working/dental_project/results/classification_main_test_errors.jsonl.gz",
+  "predictions": "/kaggle/working/dental_project/results/classification_main_test_predictions.jsonl.gz",
+  "preprocessing_size": 320,
+  "loss": 0.6406073934807222,
+  "modality_breakdown": {
+    "Bitewing": {
+      "n": 100,
+      "metrics": {
+        "selection": 0.19487179487179487,
+        "macro_f1": 0.19487179487179487,
+        "accuracy": 0.95,
+        "macro_precision": 0.2,
+        "macro_recall": 0.19,
+        "report": {
+          "caries": {
+            "precision": 1.0,
+            "recall": 0.95,
+            "f1-score": 0.9743589743589743,
+            "support": 100.0
+          },
+          "crown": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "impacted_tooth": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "rct": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "restoration": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "accuracy": 0.95,
+          "macro avg": {
+            "precision": 0.2,
+            "recall": 0.19,
+            "f1-score": 0.19487179487179487,
+            "support": 100.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 0.95,
+            "f1-score": 0.9743589743589743,
+            "support": 100.0
+          }
+        },
+        "confusion": [
+          [
+            95,
+            2,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "roc_auc_per_class": {
+          "caries": null,
+          "crown": null,
+          "impacted_tooth": null,
+          "rct": null,
+          "restoration": null
+        },
+        "average_precision_per_class": {
+          "caries": null,
+          "crown": null,
+          "impacted_tooth": null,
+          "rct": null,
+          "restoration": null
+        }
+      }
+    },
+    "Intraoral unspecified": {
+      "n": 69,
+      "metrics": {
+        "selection": 0.2833333333333333,
+        "macro_f1": 0.2833333333333333,
+        "accuracy": 0.5942028985507246,
+        "macro_precision": 0.3404761904761905,
+        "macro_recall": 0.25256410256410255,
+        "report": {
+          "caries": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "crown": {
+            "precision": 0.9523809523809523,
+            "recall": 0.5128205128205128,
+            "f1-score": 0.6666666666666666,
+            "support": 39.0
+          },
+          "impacted_tooth": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "rct": {
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1-score": 0.75,
+            "support": 28.0
+          },
+          "restoration": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 2.0
+          },
+          "accuracy": 0.5942028985507246,
+          "macro avg": {
+            "precision": 0.3404761904761905,
+            "recall": 0.25256410256410255,
+            "f1-score": 0.2833333333333333,
+            "support": 69.0
+          },
+          "weighted avg": {
+            "precision": 0.8426501035196686,
+            "recall": 0.5942028985507246,
+            "f1-score": 0.6811594202898551,
+            "support": 69.0
+          }
+        },
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            20,
+            0,
+            5,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            1,
+            0,
+            21,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        ],
+        "roc_auc_per_class": {
+          "caries": null,
+          "crown": 0.9367521367521368,
+          "impacted_tooth": null,
+          "rct": 0.9067944250871081,
+          "restoration": 0.5
+        },
+        "average_precision_per_class": {
+          "caries": null,
+          "crown": 0.9525046314442276,
+          "impacted_tooth": null,
+          "rct": 0.8523436846381208,
+          "restoration": 0.04976851851851852
+        }
+      }
+    },
+    "OPG": {
+      "n": 672,
+      "metrics": {
+        "selection": 0.34398831167775257,
+        "macro_f1": 0.34398831167775257,
+        "accuracy": 0.8422619047619048,
+        "macro_precision": 0.407860870148828,
+        "macro_recall": 0.3537986712639812,
+        "report": {
+          "caries": {
+            "precision": 0.6542056074766355,
+            "recall": 0.7608695652173914,
+            "f1-score": 0.7035175879396985,
+            "support": 92.0
+          },
+          "crown": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "impacted_tooth": {
+            "precision": 0.8850987432675045,
+            "recall": 0.9535783365570599,
+            "f1-score": 0.9180633147113594,
+            "support": 517.0
+          },
+          "rct": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 7.0
+          },
+          "restoration": {
+            "precision": 0.5,
+            "recall": 0.05454545454545454,
+            "f1-score": 0.09836065573770492,
+            "support": 55.0
+          },
+          "accuracy": 0.8422619047619048,
+          "macro avg": {
+            "precision": 0.407860870148828,
+            "recall": 0.3537986712639812,
+            "f1-score": 0.34398831167775257,
+            "support": 672.0
+          },
+          "weighted avg": {
+            "precision": 0.8114329853529023,
+            "recall": 0.8422619047619048,
+            "f1-score": 0.8106728986038674,
+            "support": 672.0
+          }
+        },
+        "confusion": [
+          [
+            70,
+            0,
+            21,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            21,
+            0,
+            493,
+            1,
+            2
+          ],
+          [
+            4,
+            0,
+            2,
+            0,
+            1
+          ],
+          [
+            11,
+            0,
+            41,
+            0,
+            3
+          ]
+        ],
+        "roc_auc_per_class": {
+          "caries": 0.9270989505247376,
+          "crown": 0.8524590163934427,
+          "impacted_tooth": 0.8942035315405253,
+          "rct": 0.79828141783029,
+          "restoration": 0.721791660527479
+        },
+        "average_precision_per_class": {
+          "caries": 0.6297445575918,
+          "crown": 0.01,
+          "impacted_tooth": 0.9592616628300807,
+          "rct": 0.03113316462345729,
+          "restoration": 0.20106380667683374
+        }
+      }
+    }
+  }
+}
