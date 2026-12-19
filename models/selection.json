@@ -1,0 +1,360 @@
+{
+  "classification:main": {
+    "task": "classification",
+    "cohort": "classification:main",
+    "architecture": "efficientnet_b0",
+    "variant": "baseline",
+    "classes": [
+      "caries",
+      "crown",
+      "impacted_tooth",
+      "rct",
+      "restoration"
+    ],
+    "multi_label": false,
+    "mask_semantic": false,
+    "size": 320,
+    "seed": 42,
+    "epochs": 6,
+    "batch": 16,
+    "lr": 0.0003,
+    "patience": 3,
+    "amp": true,
+    "augmentation": true,
+    "weighted": true,
+    "dice_loss": true,
+    "group_sample_cap": 256,
+    "pretrained_requested": true,
+    "dataset_identity": "8cfe71c74b4437f79ba17cbb7ad634d698488182f2d1e98ec2c4722f3184b907",
+    "framework": {
+      "torch": "2.11.0+cu130",
+      "torchvision": "0.26.0+cu130",
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "Pillow": "13.0.0",
+      "scikit-learn": "1.6.1",
+      "pydicom": "3.0.2",
+      "pycocotools": "2.0.11"
+    },
+    "split_sizes": {
+      "train": 1619,
+      "validation": 476,
+      "test": 841
+    },
+    "status": "trained",
+    "validation": {
+      "selection": 0.5718119221090516,
+      "macro_f1": 0.5718119221090516,
+      "accuracy": 0.6701680672268907,
+      "macro_precision": 0.6379667404596246,
+      "macro_recall": 0.5647515018001203,
+      "report": {
+        "caries": {
+          "precision": 0.6458333333333334,
+          "recall": 0.34444444444444444,
+          "f1-score": 0.4492753623188406,
+          "support": 90.0
+        },
+        "crown": {
+          "precision": 0.9117647058823529,
+          "recall": 0.6326530612244898,
+          "f1-score": 0.7469879518072289,
+          "support": 49.0
+        },
+        "impacted_tooth": {
+          "precision": 0.7118055555555556,
+          "recall": 0.9903381642512077,
+          "f1-score": 0.8282828282828283,
+          "support": 207.0
+        },
+        "rct": {
+          "precision": 0.5333333333333333,
+          "recall": 0.6896551724137931,
+          "f1-score": 0.6015037593984962,
+          "support": 58.0
+        },
+        "restoration": {
+          "precision": 0.3870967741935484,
+          "recall": 0.16666666666666666,
+          "f1-score": 0.23300970873786409,
+          "support": 72.0
+        },
+        "accuracy": 0.6701680672268907,
+        "macro avg": {
+          "precision": 0.6379667404596246,
+          "recall": 0.5647515018001203,
+          "f1-score": 0.5718119221090516,
+          "support": 476.0
+        },
+        "weighted avg": {
+          "precision": 0.6490536169401347,
+          "recall": 0.6701680672268907,
+          "f1-score": 0.6305791066723411,
+          "support": 476.0
+        }
+      },
+      "confusion": [
+        [
+          31,
+          2,
+          28,
+          26,
+          3
+        ],
+        [
+          4,
+          31,
+          2,
+          5,
+          7
+        ],
+        [
+          1,
+          0,
+          205,
+          1,
+          0
+        ],
+        [
+          6,
+          0,
+          3,
+          40,
+          9
+        ],
+        [
+          6,
+          1,
+          50,
+          3,
+          12
+        ]
+      ],
+      "roc_auc_per_class": {
+        "caries": 0.8805987334484744,
+        "crown": 0.9568417530946804,
+        "impacted_tooth": 0.9243844620440709,
+        "rct": 0.930003299785514,
+        "restoration": 0.5408759625962597
+      },
+      "average_precision_per_class": {
+        "caries": 0.5717623678507344,
+        "crown": 0.8369466782105712,
+        "impacted_tooth": 0.8596479071088239,
+        "rct": 0.6437902705834767,
+        "restoration": 0.26299170572977715
+      }
+    },
+    "best_epoch": 6,
+    "stop_reason": "epoch_budget_completed",
+    "checkpoint": "/kaggle/working/dental_project/models/classification_main_d6ca0238936c.pt",
+    "history": "/kaggle/working/dental_project/checkpoints/classification_main_efficientnet_b0_baseline_3f135d3f9719/history.csv",
+    "pretrained": false,
+    "seconds": 153.33,
+    "model_bytes": 16337317,
+    "recovery_attempts": []
+  },
+  "detection:main": {
+    "task": "detection",
+    "cohort": "detection:main",
+    "architecture": "retinanet_resnet50",
+    "variant": "no_intensity_aug",
+    "classes": [
+      "badly_decayed",
+      "caries",
+      "crown",
+      "impacted_tooth",
+      "normal_object",
+      "rct",
+      "restoration"
+    ],
+    "multi_label": false,
+    "mask_semantic": false,
+    "size": 416,
+    "seed": 42,
+    "epochs": 6,
+    "batch": 2,
+    "lr": 0.0003,
+    "patience": 3,
+    "amp": true,
+    "augmentation": false,
+    "weighted": true,
+    "dice_loss": true,
+    "group_sample_cap": 256,
+    "pretrained_requested": true,
+    "dataset_identity": "07a598b9fb8758ee648dd7f1bac3d98f54bf8e9368896e99f4ac5dd25fe09982",
+    "framework": {
+      "torch": "2.11.0+cu130",
+      "torchvision": "0.26.0+cu130",
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "Pillow": "13.0.0",
+      "scikit-learn": "1.6.1",
+      "pydicom": "3.0.2",
+      "pycocotools": "2.0.11"
+    },
+    "split_sizes": {
+      "train": 3754,
+      "validation": 1062,
+      "test": 2395
+    },
+    "status": "trained",
+    "validation": {
+      "selection": 0.13519361816743508,
+      "map50": 0.27409289939648723,
+      "map50_95": 0.13519361816743508,
+      "protocol": "class TP matching by score, 101 recall points, IoU 0.50–0.95, at most 100 predictions/image; no crowd, area bins or ignored GT",
+      "per_class": {
+        "badly_decayed": {
+          "ap50": 0.015073572757297172,
+          "ap50_95": 0.004216106507298567,
+          "truth": 65,
+          "precision_at_030": 0.0,
+          "recall_at_030": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 65,
+          "matched_iou": 0.0
+        },
+        "caries": {
+          "ap50": 2.597677238870738e-05,
+          "ap50_95": 6.848873598824642e-06,
+          "truth": 610,
+          "precision_at_030": 0.0,
+          "recall_at_030": 0.0,
+          "tp": 0,
+          "fp": 21,
+          "fn": 610,
+          "matched_iou": 0.0
+        },
+        "crown": {
+          "ap50": 0.5466629561071641,
+          "ap50_95": 0.2835105198060893,
+          "truth": 477,
+          "precision_at_030": 0.3779128672745694,
+          "recall_at_030": 0.7819706498951782,
+          "tp": 373,
+          "fp": 614,
+          "fn": 104,
+          "matched_iou": 0.7590853376938255
+        },
+        "impacted_tooth": {
+          "ap50": 0.8778242761035361,
+          "ap50_95": 0.5254421341242327,
+          "truth": 1887,
+          "precision_at_030": 0.7326898866974402,
+          "recall_at_030": 0.9252782193958664,
+          "tp": 1746,
+          "fp": 637,
+          "fn": 141,
+          "matched_iou": 0.7966759153999141
+        },
+        "normal_object": {
+          "ap50": 0.12636688870578872,
+          "ap50_95": 0.039703482044385646,
+          "truth": 43,
+          "precision_at_030": 0.0,
+          "recall_at_030": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 43,
+          "matched_iou": 0.0
+        },
+        "rct": {
+          "ap50": 0.04867254173101119,
+          "ap50_95": 0.008528949993696959,
+          "truth": 977,
+          "precision_at_030": 0.08770555990602975,
+          "recall_at_030": 0.2292732855680655,
+          "tp": 224,
+          "fp": 2330,
+          "fn": 753,
+          "matched_iou": 0.6042719020375183
+        },
+        "restoration": {
+          "ap50": 0.30402408359822486,
+          "ap50_95": 0.08494728582274355,
+          "truth": 2627,
+          "precision_at_030": 0.2797502926258291,
+          "recall_at_030": 0.5458698134754473,
+          "tp": 1434,
+          "fp": 3692,
+          "fn": 1193,
+          "matched_iou": 0.6660218259197564
+        }
+      }
+    },
+    "best_epoch": 6,
+    "stop_reason": "epoch_budget_completed",
+    "checkpoint": "/kaggle/working/dental_project/models/detection_main_281b99296a15.pt",
+    "history": "/kaggle/working/dental_project/checkpoints/detection_main_retinanet_resnet50_no_intensity_aug_7ad589078478/history.csv",
+    "pretrained": false,
+    "seconds": 1558.98,
+    "model_bytes": 129705795,
+    "recovery_attempts": []
+  },
+  "segmentation:main": {
+    "task": "segmentation",
+    "cohort": "segmentation:main",
+    "architecture": "unet",
+    "variant": "baseline",
+    "classes": [
+      "annotated_foreground"
+    ],
+    "multi_label": false,
+    "mask_semantic": false,
+    "size": 416,
+    "seed": 42,
+    "epochs": 6,
+    "batch": 8,
+    "lr": 0.001,
+    "patience": 3,
+    "amp": true,
+    "augmentation": true,
+    "weighted": true,
+    "dice_loss": true,
+    "group_sample_cap": 256,
+    "pretrained_requested": true,
+    "dataset_identity": "b5490a05f18dcf02374c59868f7ed3a40cccc0c1ce85315fd11a01c42f72ba6a",
+    "framework": {
+      "torch": "2.11.0+cu130",
+      "torchvision": "0.26.0+cu130",
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "Pillow": "13.0.0",
+      "scikit-learn": "1.6.1",
+      "pydicom": "3.0.2",
+      "pycocotools": "2.0.11"
+    },
+    "split_sizes": {
+      "train": 6412,
+      "validation": 1885,
+      "test": 5523
+    },
+    "status": "trained",
+    "validation": {
+      "selection": 0.6581400812911545,
+      "macro_dice": 0.6581400812911545,
+      "macro_iou": 0.4904685445291676,
+      "mean_per_image_dice": 0.661758518858923,
+      "both_empty_images_excluded_from_image_mean": 0,
+      "per_class": {
+        "annotated_foreground": {
+          "dice": 0.6581400812911545,
+          "iou": 0.4904685445291676,
+          "precision": 0.7100018348489356,
+          "recall": 0.613339018185093,
+          "pixel_accuracy": 0.9805664261757805
+        }
+      }
+    },
+    "best_epoch": 5,
+    "stop_reason": "epoch_budget_completed",
+    "checkpoint": "/kaggle/working/dental_project/models/segmentation_main_289ab6c7b5c2.pt",
+    "history": "/kaggle/working/dental_project/checkpoints/segmentation_main_unet_baseline_0198cb89bff1/history.csv",
+    "pretrained": false,
+    "seconds": 2898.32,
+    "model_bytes": 1966025,
+    "recovery_attempts": []
+  }
+}
