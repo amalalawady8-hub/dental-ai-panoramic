@@ -1,0 +1,40 @@
+{
+  "seed": 42,
+  "epochs": 6,
+  "patience": 3,
+  "workers": 2,
+  "resume": true,
+  "allow_install_missing": false,
+  "use_cached_pretrained": true,
+  "phash_distance": 6,
+  "use_bounded_voc_repair": false,
+  "allow_declared_intraoral_family": true,
+  "train_source_local_yolo_ids": false,
+  "run_controlled_ablation": true,
+  "run_yolo_if_available": true,
+  "tasks": [
+    "classification",
+    "detection",
+    "segmentation"
+  ],
+  "sizes": {
+    "classification": 320,
+    "detection": 416,
+    "segmentation": 416
+  },
+  "batches": {
+    "classification": 16,
+    "detection": 2,
+    "segmentation": 8
+  },
+  "learning_rates": {
+    "classification": 0.0003,
+    "detection": 0.0003,
+    "segmentation": 0.001
+  },
+  "max_images_per_group_per_epoch": 256,
+  "geometry_preview_count": 6,
+  "archive_max_bytes": 3000000000,
+  "make_zip": true,
+  "publish_identifying_paths": false
+}

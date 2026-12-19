@@ -1,0 +1,21 @@
+{
+  "sizes": {
+    "classification": 320,
+    "detection": 416,
+    "segmentation": 416
+  },
+  "pixel_range": [
+    0,
+    1
+  ],
+  "preserve_aspect_ratio": true,
+  "padding_value": 0,
+  "image_interpolation": "bilinear",
+  "mask_interpolation": "nearest",
+  "mask_overlap": "independent channel union",
+  "classification_network_input": "gray repeated over 3 channels; ImageNet normalization",
+  "detection_network_input": "gray repeated over 3 channels; model normalization",
+  "segmentation_network_input": "one channel",
+  "augmentation": "train-only intensity perturbation",
+  "exported_dataset": "traceable JSONL manifests; model-specific conversion is lazy except optional YOLO"
+}

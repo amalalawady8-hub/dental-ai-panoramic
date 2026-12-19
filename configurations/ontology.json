@@ -1,0 +1,32 @@
+{
+  "atomic_mapping": {
+    "caries": "caries",
+    "tooth_decay": "caries",
+    "dental_caries": "caries",
+    "rct": "rct",
+    "root_canal_treatment": "rct",
+    "root_canal": "rct",
+    "restoration": "restoration",
+    "filling": "restoration",
+    "dental_filling": "restoration",
+    "crown": "crown",
+    "dental_crown": "crown",
+    "impacted": "impacted_tooth",
+    "impacted_tooth": "impacted_tooth",
+    "impacted_teeth": "impacted_tooth",
+    "healthy": "healthy",
+    "healthy_image": "healthy",
+    "healthy_teeth": "healthy",
+    "other": "other",
+    "other_conditions": "other",
+    "badly_decayed": "badly_decayed"
+  },
+  "ambiguous_labels": [
+    "healthy_or_other",
+    "multiple_conditions"
+  ],
+  "normal_image": "unresolved",
+  "normal_object": "original XML object class; not image health",
+  "blank_annotation": "unverified negative; excluded",
+  "polygon_overlap": "multi-hot channels use union per class; binary union uses all polygons"
+}
