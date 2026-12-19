@@ -1,0 +1,17 @@
+# Model weights are too large for git.
+# The trained checkpoints live in the Kaggle notebook output (dental_project/models/).
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
